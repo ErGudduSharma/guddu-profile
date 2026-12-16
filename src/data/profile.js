@@ -18,11 +18,11 @@ const PROFILE = {
     // accent color, matched against the end of headline.
     headline: "I build full-stack applications with AI at the core.",
     headlineAccent: "AI at the core.",
-    heroSummary: "Full Stack AI Developer in Jaipur. I lead a technical team at Create Consciously AI, building FastAPI and React products with LLM agents, RAG pipelines and n8n automation.",
+    heroSummary: "Full Stack AI Developer in Jaipur. At Create Consciously AI I build FastAPI and React products with LLM agents, RAG pipelines and n8n automation.",
 
     // Typed "role >" line in the hero cycles through these (matches the
     // resume header's own title list, in its own order).
-    titles: ["Full Stack AI Developer", "AI/ML Engineer", "Technical Team Leadership", "GenAI & Automation"],
+    titles: ["Full Stack AI Developer", "LLM Agents & RAG", "FastAPI + React", "GenAI & Automation"],
 
     // Profile card back face ("Quick facts").
     focus: "AI agents, RAG pipelines, full-stack apps, n8n automation",

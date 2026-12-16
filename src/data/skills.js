@@ -6,7 +6,7 @@
 const SKILLS = [
     {
         group: "AI and LLMs",
-        items: ["Generative AI", "Agentic AI", "AI Agents", "Prompt Engineering", "LangChain", "LangGraph", "RAG Pipelines", "LLM Fine-Tuning", "Google Gemini", "Claude", "ChatGPT", "Grok", "OpenAI APIs", "Transformers", "Hugging Face"]
+        items: ["Generative AI", "Agentic AI", "AI Agents", "Prompt Engineering", "LangChain", "LangGraph", "RAG Pipelines", "LLM Fine-Tuning", "Google Gemini", "OpenAI APIs", "Transformers", "Hugging Face"]
     },
     {
         group: "Full-stack",
@@ -29,8 +29,8 @@ const SKILLS = [
         items: ["NumPy", "Pandas", "Matplotlib", "Seaborn", "EDA", "Data Cleaning", "Statistical Analysis", "FAISS", "Pinecone", "Chroma"]
     },
     {
-        group: "Leadership",
-        items: ["Technical Team Leadership", "Task Planning", "Code Review", "Team Coordination", "Project Delivery", "Debugging"]
+        group: "Team and delivery",
+        items: ["Task Planning", "Code Review", "Team Coordination", "Project Delivery", "Debugging"]
     }
 ];
 

@@ -4,28 +4,6 @@
 // falls back to a GitHub profile link instead.
 const PROJECTS = [
     {
-        id: "ai-ops-research-agent",
-        title: "AI Ops Research Agent",
-        tabLabel: "Research Agent",
-        category: "AI Agents / Full-Stack",
-        date: "Feb 2026",
-        color: "lime",
-        headline: "~70% less research prep time",
-        flow: ["Plan", "Search", "Write", "Review"],
-        summary: "A multi-agent system that turns a single prompt into a structured research paper.",
-        description: "Architected an autonomous multi-agent AI system using LangGraph orchestration that generates structured research papers from a single user prompt by coordinating planning, web search, writing, and review agents. Integrated the Tavily API for real-time web data extraction and automated literature review, reducing research preparation time by ~70%. Built a full-stack real-time monitoring dashboard with FastAPI and React using live WebSocket updates.",
-        caseStudy: {
-            whatItDoes: "Coordinates planning, web search, writing and review agents with LangGraph orchestration.",
-            howBuilt: "Tavily API for real-time web data and automated literature review. A FastAPI and React dashboard shows each run live over WebSockets.",
-            resultLabel: "Result",
-            result: "Research preparation time down by ~70%, with 4+ specialised agents working end to end."
-        },
-        tech: ["LangGraph", "Google Gemini", "Tavily API", "FastAPI", "React"],
-        skills: ["python", "langgraph", "agentic-ai", "fastapi", "react"],
-        repo: "",
-        demo: ""
-    },
-    {
         id: "whatsapp-chatbot",
         title: "AI Agent WhatsApp Chatbot",
         tabLabel: "WhatsApp Chatbot",
@@ -44,6 +22,28 @@ const PROJECTS = [
         },
         tech: ["Python", "NLP", "WhatsApp API", "Real-time DB"],
         skills: ["python"],
+        repo: "",
+        demo: ""
+    },
+    {
+        id: "ai-ops-research-agent",
+        title: "AI Ops Research Agent",
+        tabLabel: "Research Agent",
+        category: "AI Agents / Full-Stack",
+        date: "Feb 2026",
+        color: "lime",
+        headline: "~70% less research prep time",
+        flow: ["Plan", "Search", "Write", "Review"],
+        summary: "A multi-agent system that turns a single prompt into a structured research paper.",
+        description: "Architected an autonomous multi-agent AI system using LangGraph orchestration that generates structured research papers from a single user prompt by coordinating planning, web search, writing, and review agents. Integrated the Tavily API for real-time web data extraction and automated literature review, reducing research preparation time by ~70%. Built a full-stack real-time monitoring dashboard with FastAPI and React using live WebSocket updates.",
+        caseStudy: {
+            whatItDoes: "Coordinates planning, web search, writing and review agents with LangGraph orchestration.",
+            howBuilt: "Tavily API for real-time web data and automated literature review. A FastAPI and React dashboard shows each run live over WebSockets.",
+            resultLabel: "Result",
+            result: "Research preparation time down by ~70%, with 4+ specialised agents working end to end."
+        },
+        tech: ["LangGraph", "Google Gemini", "Tavily API", "FastAPI", "React"],
+        skills: ["python", "langgraph", "agentic-ai", "fastapi", "react"],
         repo: "",
         demo: ""
     },
